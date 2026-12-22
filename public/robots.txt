@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /student/
+Disallow: /api/
+
+Sitemap: https://excellence-club.onrender.com/sitemap.xml
